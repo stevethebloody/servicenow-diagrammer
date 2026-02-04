@@ -1,0 +1,21 @@
+# Environment variables (credentials)
+.env
+.env.local
+.env.*.local
+
+# Output files
+*.png
+*.mmd
+table-diagram.md
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+
+# Bun
+node_modules/
+bun.lockb
